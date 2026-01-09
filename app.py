@@ -5,7 +5,7 @@ st.set_page_config(page_title="냥챗", page_icon="🐾 😸 🐈‍⬛ 😻 �
 
 with st.sidebar:
     st.header("냥챗")
-    api_key = "AIzaSyAVI7CO-oOK112RPKSo4U4RVQTSQSCia3Y"
+    api_key = st.secrets["GEMINI_API_KEY"]
 
 st.title("🐾 😸 🐈‍⬛ 😻 🐱 🐾")
 
